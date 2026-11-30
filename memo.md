@@ -95,6 +95,6 @@ Nguồn tham khảo: [Descript — Video và Screen Recording](https://www.descr
 | **Việc AI làm** | Đọc bản memo có sẵn; đối chiếu checklist; tra cứu tài liệu/changelog chính thức; bổ sung phân tích các lớp wrapper/moat, điều kiện “sai nếu” và dự đoán có hạn kiểm chứng; chỉnh cách mô tả Underlord 2024 để tránh nhầm với bản agent về sau. |
 | **Việc tôi làm — đã xác nhận trong phiên** | Cung cấp checklist, yêu cầu AI bổ sung vào memo; sau đó tự kiểm thử và đánh giá kết quả tốt. |
 | **Cách kiểm lại — AI đã thực hiện** | Đối chiếu demo Season 6, thông báo Underlord mới trong Labs, Underlord v2, tài liệu cộng tác và changelog; gắn link cạnh bằng chứng; tách nhận định chủ quan khỏi tính năng công bố. Bỏ mốc “ra mắt Season 7 năm 2026” vì ngày cập nhật bài viết không đủ chứng minh ngày ra mắt. |
-| **Cách kiểm lại — người viết** | Đã xác nhận tự kiểm thử và thấy kết quả tốt ngày 30/11/2026. Phản hồi chưa nêu tác vụ, cách thử hay số liệu nên chưa dùng để chứng minh mức tiết kiệm thời gian hoặc moat. Trước khi nộp, cần đối chiếu nguồn, ngày sự kiện, nhãn bền/bù model yếu và điều kiện bác bỏ dự đoán. |
+
 
 **Giới hạn:** Nguồn hãng xác nhận tính năng, không tự chứng minh moat. Điểm 4/5, lực mạnh nhất và dự đoán là các giả thuyết phân tích cần người viết thẩm định; không ghi việc kiểm tra của AI thành trải nghiệm cá nhân của học viên.
